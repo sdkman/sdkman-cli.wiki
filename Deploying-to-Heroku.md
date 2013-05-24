@@ -11,7 +11,7 @@ Pushing to the appropriate branch will trigger a build of that branch on [drone.
 Heroku instances are provisioned using a special [Vert.x Buildpack](https://github.com/marcoVermeulen/heroku-buildpack-vertx-jdk7) as follows:
 
     heroku apps:create --app myapp
-    heroku config:add --app myapp BUILDPACK_URL=https://github.com/kr/heroku-buildpack-inline.git
+    heroku config:add --app myapp BUILDPACK_URL=https://github.com/marcoVermeulen/heroku-buildpack-vertx-jdk7.git
 
 A new Heroku instance needs to be backed by a MongoDB instance (currently hosted at [MongoHQ](https://www.mongohq.com)), and the database can be configured by setting the following environment variables on Heroku:
 
@@ -31,4 +31,3 @@ This is performed by issuing the following command using the heroku toolbelt:
         GVM_DB_NAME="gvm" \
         GVM_DB_USERNAME="myusername" \
         GVM_DB_PASSWORD="mypassword"
-
