@@ -6,7 +6,7 @@ GVM is deployed to three distinct Heroku applications matching branches on GitHu
 
 Pushing to the appropriate branch will trigger a build of that branch on [drone.io](https://drone.io/github.com/gvmtool/gvm), which will in turn deploy to the appropriate Heroku instance.
 
-## Getting a GVM instance running.
+### Getting a GVM instance running.
 
 Heroku instances are provisioned using a special [Vert.x Buildpack](https://github.com/marcoVermeulen/heroku-buildpack-vertx-jdk7) as follows:
 
