@@ -25,7 +25,7 @@ This will provision a new empty Heroku Vert.x application and add a `heroku` rem
     GVM_DB_PASSWORD="mypassword"
     GVM_DB_USERNAME="myusername"
 
-This is performed by issuing the following command using the heroku toolbelt:
+This is performed by issuing the following command using the Heroku toolbelt:
 
     $ heroku config:set --app mygvm \
         GVM_DB_ADDRESS="mongo-persistor" \
@@ -49,5 +49,3 @@ After a few moments, your application should be up and running which can be conf
 
     $ curl -s http://mygvm.herokuapp.com/alive
     OK
-
-Happy deploying!
