@@ -10,13 +10,13 @@ Pushing to the appropriate branch will trigger a build of that branch on [drone.
 
 To deploy to Heroku, you need to follow their initial instructions for [getting started](https://devcenter.heroku.com/articles/quickstart#step-1-sign-up).
 
-Because GVM is a [Vert.x](http://vertx.io/) application, Heroku instances are provisioned using a special Vert.x [Buildpack](https://github.com/marcoVermeulen/heroku-buildpack-vertx-jdk7). Open a terminal and run the following commands:
+Because GVM is a [Vert.x](http://vertx.io/) application, Heroku instances are provisioned using a special [Vert.x Buildpack](https://github.com/marcoVermeulen/heroku-buildpack-vertx-jdk7). Open a terminal and run the following commands:
 
     $ cd /path/to/my/gvm
     $ heroku apps:create --app mygvm
     $ heroku config:add --app mygvm BUILDPACK_URL=https://github.com/marcoVermeulen/heroku-buildpack-vertx-jdk7.git
 
-This will provision a new Heroku Vert.x application and add a `heroku` remote to your git repo. A new Heroku instance needs to be backed by a MongoDB database. Our dev, beta and production instances are currently hosted at [MongoHQ](https://www.mongohq.com), although other providers will work equally well. The database can be configured by setting the following environment variables on Heroku:
+This will provision a new empty Heroku Vert.x application and add a `heroku` remote to your git repo. A new Heroku instance needs to be backed by a MongoDB database. Our dev, beta and production instances are currently hosted at [MongoHQ](https://www.mongohq.com), although other providers will work equally well. The database can be configured by setting the following environment variables on Heroku:
 
     GVM_DB_ADDRESS="mongo-persistor"
     GVM_DB_HOST="xxx.mongohq.com"
