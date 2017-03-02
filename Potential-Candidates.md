@@ -1,5 +1,4 @@
-Potential Candidates
-====================
+Potential Candidates to be added to SDKMAN!. 
 
 Application Servers
 -------------------
