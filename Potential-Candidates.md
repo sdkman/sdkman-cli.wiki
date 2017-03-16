@@ -1,4 +1,4 @@
-Potential Candidates to be added to SDKMAN! (all Java based SDKs). 
+Potential Candidates to be added to SDKMAN! *(all Java or JVM based)* . 
 
 Application Servers
 -------------------
@@ -22,4 +22,11 @@ Other
   * Cayenne http://cayenne.apache.org/ - *(for the Cayenne Modeler)*  
   * JMeter http://jmeter.apache.org/
   * Kafka http://kafka.apache.org/ 
+
+Languages
+---------
+
+  * Jython http://www.jython.org/
+  * JRuby http://jruby.org/
+  * tuProlog http://tuprolog.alice.unibo.it/
   
