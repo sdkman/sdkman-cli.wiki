@@ -1,16 +1,25 @@
-Potential Candidates to be added to SDKMAN!. 
+Potential Candidates to be added to SDKMAN! (all Java based SDKs). 
 
 Application Servers
 -------------------
 
-  * Tomcat http://tomcat.apache.org/ - *see https://github.com/sdkman/sdkman-cli/issues/477*
-  * TomEE https://tomee.apache.org/apache-tomee.html
   * Jetty http://www.eclipse.org/jetty/
+  * Tomcat http://tomcat.apache.org/ - *see https://github.com/sdkman/sdkman-cli/issues/477*
+  * TomEE https://tomee.apache.org/apache-tomee.html  
   * WildFly (JBoss) http://wildfly.org/
+
+
+Databases
+---------
+
+   * Derby Database https://db.apache.org/derby/
+   * H2 Database http://h2database.com/
+   * OrientDB http://orientdb.com/orientdb/
 
 Other
 -----
-  * Kafka http://kafka.apache.org/ 
-  * Cayenne http://cayenne.apache.org/ - *(for the Cayenne Modeler)*
-  * H2 Database http://h2database.com/  - *(a Java based DB)*
+
+  * Cayenne http://cayenne.apache.org/ - *(for the Cayenne Modeler)*  
   * JMeter http://jmeter.apache.org/
+  * Kafka http://kafka.apache.org/ 
+  
