@@ -1,1 +1,1 @@
-Welcome to the gvm wiki!
+Welcome to the SDKMAN wiki.
