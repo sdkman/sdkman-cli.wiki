@@ -4,4 +4,4 @@ Unfortunately the Russian authorities have blocked all access to [Digital Ocean]
 
 ### I'm not seeing version XXX of my favourite SDK on SDKMAN. What can I do?
 
-Adding a new Version to a Candidate on SDKMAN is as simple as raising a pull request on our [Database Migrations project](https://github.com/sdkman/sdkman-db-migrations). The PR will be reviewed and as soon as it has been approved and merged will be added to SDKMAN.
+Adding a new Version to an existing Candidate on SDKMAN is as simple as raising a pull request on our [Database Migrations project](https://github.com/sdkman/sdkman-db-migrations). When the PR has been reviewed, approved and merged it will be run against our database making it available for all to use.
