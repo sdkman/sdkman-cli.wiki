@@ -8,4 +8,7 @@ Adding a new Version to an existing Candidate on SDKMAN is as simple as raising 
 
 ### IntelliJ IDEA is not loading Java JDK when using SDKMAN on ArchLinux. What can I do?
 
-There is a chance it might be conflicting with the built-in script `archlinux-java` that comes with your distribution of ArchLinux. Run `archlinux-java unset` then remove all versions of java from the default locations. Afterwards install the desired versions with SDKMAN and use the java versions installed at `$HOME/.sdkman/candidates/`.   
+There is a chance it might be conflicting with the built-in script `archlinux-java` that comes with your distribution of ArchLinux. Run `archlinux-java unset` then remove all versions of java from the default locations. Afterwards install the desired versions with SDKMAN and use the java versions installed at `$HOME/.sdkman/candidates/`. 
+
+### On Mac, /usr/libexec/java_home does not detect alternatives installed by SDKMAN. What can I do?  
+
