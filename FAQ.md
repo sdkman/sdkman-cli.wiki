@@ -12,4 +12,4 @@ There is a chance it might be conflicting with the built-in script `archlinux-ja
 
 ### On Mac, /usr/libexec/java_home does not detect alternatives installed by SDKMAN. What can I do?  
 
-This is a tool provided by OSX on system level. On the other hand, SDKMAN is a tool that lives only in your user space (home folder). *These tools are mutually exclusive and can't be used together*; `java_home` can only control what has been installed through it's own package manager and doesn't know about SDKMAN. Since SDKMAN already controls the setting of the `JAVA_HOME` variable, there is no need for using `java_home`.
+The `java_home` tool is a system level tool provided by OSX. On the other hand, SDKMAN is a userspace tool that operates on your home folder only. *These tools are mutually exclusive and can't be used together*; `java_home` can only control what has been installed through OSX's own package manager and doesn't know about SDKMAN. Since SDKMAN already controls the setting of the `JAVA_HOME` variable, there is no need for using `java_home`.
