@@ -13,3 +13,7 @@ There is a chance it might be conflicting with the built-in script `archlinux-ja
 ### On Mac, /usr/libexec/java_home does not detect alternatives installed by SDKMAN. What can I do?  
 
 The `java_home` tool is a system level tool provided by OSX. On the other hand, SDKMAN is a userspace tool that operates on your home folder only. *These tools are mutually exclusive and can't be used together*; `java_home` can only control what has been installed through OSX's own package manager and doesn't know about SDKMAN. Since SDKMAN already controls the setting of the `JAVA_HOME` variable, there is no need for using `java_home`.
+
+### When I run `sdk update` on OSX it says I need to update my bash to 4. But I have bash 5. What's up with that?
+
+When installing the latest version of bash with Homebrew, it installs the binary into `/usr/local/bin/`. Most terminal emulators have bash set to `/bin/bash`. Simply go into _Terminal -> Preferences -> General_, then change _Command_ from `/bin/bash` to `/usr/local/bin/bash`. After changing this, all should be fine and the message should go away!
