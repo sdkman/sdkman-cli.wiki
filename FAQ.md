@@ -17,3 +17,5 @@ The `java_home` tool is a system level tool provided by OSX. On the other hand, 
 ### When I run `sdk update` on OSX, it says that my bash version is out of date. I need to update to version 4 although I already have 5 installed. What's up with that?
 
 When installing the latest version of bash with Homebrew, it installs the binary into `/usr/local/bin/`. Most terminal emulators have bash set to `/bin/bash`. Simply go into _Terminal -> Preferences -> General_, then change _Command_ from `/bin/bash` to `/usr/local/bin/bash`. After changing this, all should be fine and the message should go away!
+
+_If your questions haven't been answered, please feel free to join the SDKMAN [Slack](https://sdkman.slack.com) and get help in the [user-issues](https://sdkman.slack.com/app_redirect?channel=user-issues) channel._
