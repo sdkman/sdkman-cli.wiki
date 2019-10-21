@@ -1,0 +1,1 @@
+If your questions haven't been answered, please feel free to join the [SDKMAN Slack](https://sdkman.slack.com) and get help in the [user-issues](https://sdkman.slack.com/app_redirect?channel=user-issues) channel.
