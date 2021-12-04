@@ -26,7 +26,22 @@ class BogusMigrations {
 }
 ```
 _BobusMigrations.scala_
-  
+
+---
+**NOTE**
+
+The `ChangeLog` has an `order` parameter that should be set to the next highest value in the repository. You can determine this easily by running the following command in the directory of the repository:
+
+```
+$ grep -R --no-filename '@ChangeLog' | sort | tail -n 1
+
+@ChangeLog(order = "099")
+```
+
+Choose the next number in the sequence for your new changelog. In this example, it would be `100`.
+
+---
+
 ### Request API credentials
 
 The SDKMAN Vendor API is used to publish, default and announce new versions. Send your public GPG key to info@sdkman.io, and you will receive a response with an encrypted message containing API credentials.
