@@ -8,7 +8,7 @@ Several steps are required for vendor onboarding on SDKMAN!
 
 ### Create the new candidate
 
-Create a new candidate raising a PR on our [database migrations project](https://github.com/sdkman/sdkman-db-migrations). As shown below for this bogus candidate, the migration should live in a new changelog file and declare a single changeset. Do not add any versions, as you will use the API for this purpose later. Once merged, the candidate will appear in the SDKMAN CLI and on our website with a _Coming Soon!_ annotation.
+Please create a new candidate raising a PR on our [database migrations project](https://github.com/sdkman/sdkman-db-migrations). As shown below for this bogus candidate, the migration should live in a new changelog file and declare a single changeset. Do not add any versions, as you will use the API for this purpose later. Once merged, the candidate will appear in the SDKMAN CLI and on our website with a _Coming Soon!_ annotation.
 
 ```scala
 @ChangeLog(order = "004")
@@ -30,7 +30,7 @@ _BobusMigrations.scala_
 ---
 **NOTE**
 
-The `ChangeLog` has an `order` parameter that should be set to the next highest value in the repository. You can determine this easily by running the following command in the directory of the repository:
+The `ChangeLog` has an `order` parameter that should be set to the next highest value in the repository. You can determine this quickly by running the following command in the directory of the repository:
 
 ```
 $ grep -R --no-filename '@ChangeLog' | sort | tail -n 1
@@ -38,7 +38,7 @@ $ grep -R --no-filename '@ChangeLog' | sort | tail -n 1
 @ChangeLog(order = "099")
 ```
 
-Choose the next number in the sequence for your new changelog. In this example, it would be `100`.
+Choose the following number in the sequence for your new changelog. In this example, it would be `100`.
 
 ---
 
@@ -46,8 +46,8 @@ Choose the next number in the sequence for your new changelog. In this example, 
 
 The SDKMAN Vendor API is used to publish, default and announce new versions. Send your public GPG key to info@sdkman.io, and you will receive a response with an encrypted message containing API credentials.
 
-Attempt your first release using the process outlined on our [vendors page](https://sdkman.io/vendors) on the website. You can use one of several options via REST, Gradle or Maven release plugins.
+Attempt your first release using the process outlined on our [vendors page](https://sdkman.io/vendors) on the website. You can use several options via REST, Gradle or Maven release plugins.
 
 ### Support
 
-For help on getting set up or for general troubleshooting, please join our [Slack #vendors](https://sdkman.slack.com/archives/C02PF215HJ9) channel. If you are not a member of our Slack yet, feel free to sign up in your browser with our [Slackin](https://slack.sdkman.io). 
+For help getting set up or with general troubleshooting, please join our [Slack #vendors](https://sdkman.slack.com/archives/C02PF215HJ9) channel. If you are not an SDKMAN Slack member, feel free to sign up in your browser with our [Slackin](https://slack.sdkman.io).
