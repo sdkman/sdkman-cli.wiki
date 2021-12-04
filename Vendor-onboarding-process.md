@@ -2,7 +2,7 @@ Several steps are required for vendor onboarding on SDKMAN!
 
 ### Prerequisites
 
-* The proposed candidate is a well-formed SDK archive.
+* The proposed candidate is distributed as a well-formed SDK archive.
 * You have a public GPG key available for sharing encrypted credentials.
 * You are an owner or maintainer of the candidate to be published.
 
