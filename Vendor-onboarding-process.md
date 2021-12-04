@@ -50,4 +50,4 @@ Attempt your first release using the process outlined on our [vendors page](http
 
 ### Support
 
-For help getting set up or with general troubleshooting, please join our [Slack #vendors](https://sdkman.slack.com/archives/C02PF215HJ9) channel. If you are not an SDKMAN Slack member, feel free to sign up in your browser with our [Slackin](https://slack.sdkman.io).
+For help getting set up or with general troubleshooting, please join our [Slack #vendors](https://sdkman.slack.com/archives/C02PF215HJ9) channel. If you are not an SDKMAN Slack member, feel free to sign up in your browser with our [Slackin service](https://slack.sdkman.io).
