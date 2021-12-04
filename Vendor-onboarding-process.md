@@ -1,0 +1,38 @@
+Several steps are required for vendor onboarding on SDKMAN!
+
+## Prerequisites
+
+* The proposed candidate is a well-formed SDK archive.
+* You have a public GPG key available for sharing encrypted credentials.
+* You are an owner or maintainer of the candidate to be published.
+
+## Create the new candidate
+
+Create a new candidate raising a PR on our [database migrations project](https://github.com/sdkman/sdkman-db-migrations). As shown below for this bogus candidate, the migration should live in a new changelog file and declare a single changeset. Do not add any versions, as you will use the API for this purpose later. Once merged, the candidate will appear in the SDKMAN CLI and on our website with a _Coming Soon!_ annotation.
+
+```scala
+@ChangeLog(order = "004")
+class BogusMigrations {
+    @ChangeSet(order = "001", id = "001_add_bogus_1_2_3", author = "myGithubUser")
+    def migration001(implicit db: MongoDatabase) = {
+        Candidate(
+          candidate = "bogus",
+          name = "Bogus",
+          description = "This is a fake candidate.",
+          websiteUrl = "https://bogus.example.org/",
+          distribution = "UNIVERSAL"
+        ).insert()
+    }
+}
+```
+_BobusMigrations.scala_
+  
+## Request API credentials
+
+The SDKMAN Vendor API is used to publish, default and announce new versions. Send your public GPG key to info@sdkman.io, and you will receive a response with an encrypted message containing API credentials.
+
+Attempt your first release using the process outlined on our [vendors page](https://sdkman.io/vendors) on the website. You can use one of several options via REST, Gradle or Maven release plugins.
+
+## Support
+
+For help on getting set up or for general troubleshooting, please join our [Slack #vendors](https://sdkman.slack.com/archives/C02PF215HJ9) channel. If you are not a member of our Slack yet, feel free to sign up in your browser with our [Slackin](https://slack.sdkman.io). 
