@@ -30,7 +30,7 @@ _BogusMigrations.scala_
 ---
 **NOTE**
 
-The `ChangeLog` has an `order` parameter that should be set to the next highest value in the repository. You can determine this quickly by running the following command in the directory of the repository:
+The `ChangeLog` has an `order` parameter that should be set to the next highest value in the repository. You can determine this quickly by running the following command in the database migrations repository directory:
 
 ```
 $ grep -R --no-filename '@ChangeLog' | sort | tail -n 1
