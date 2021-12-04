@@ -25,7 +25,7 @@ class BogusMigrations {
     }
 }
 ```
-_BobusMigrations.scala_
+_BogusMigrations.scala_
 
 ---
 **NOTE**
