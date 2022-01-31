@@ -38,13 +38,13 @@ $ grep -R --no-filename '@ChangeLog' | sort | tail -n 1
 @ChangeLog(order = "099")
 ```
 
-Choose the following number in the sequence for your new changelog. In this example, it would be `100`.
+Choose the **following number in the sequence** for your new changelog. In this example, it would be `100`.
 
 ---
 
 ### Request API credentials
 
-The SDKMAN Vendor API is used to publish, default and announce new versions. Send your public GPG key to info@sdkman.io, and you will receive a response with an encrypted message containing API credentials.
+The SDKMAN Vendor API is used to publish, default and announce new versions. [Export your public GPG key](https://www.gnupg.org/gph/en/manual/x56.html), then send it to info@sdkman.io and you will receive a response with an encrypted message containing API credentials.
 
 Attempt your first release using the process outlined on our [vendors page](https://sdkman.io/vendors) on the website. You can use several options via REST, Gradle or Maven release plugins.
 
