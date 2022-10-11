@@ -14,4 +14,9 @@ There is a chance it might be conflicting with the built-in script `archlinux-ja
 
 The `java_home` tool is a system level tool provided by OSX. On the other hand, SDKMAN is a userspace tool that operates on your home folder only. *These tools are mutually exclusive and can't be used together*; `java_home` can only control what has been installed through OSX's own package manager and doesn't know about SDKMAN. Since SDKMAN already controls the setting of the `JAVA_HOME` variable, there is no need for using `java_home`.
 
+### SDK is flooding my build pipeline logs with the progress bar. How do I prevent this from happening?
+
+The progress bar is part of curl, which we use for our scripts. To prevent the displaying of the progress bar you can add a `.curlrc` file to the users home directory (`~/.curlrc`) and fill it with the following content: `--no-progress-bar`.
+If this is not enough for you, you can also silence curl with the content `-s` in the same file.
+
 _If your questions haven't been answered, please feel free to join the SDKMAN [Slack](https://sdkman.slack.com) and get help in the [user-issues](https://sdkman.slack.com/app_redirect?channel=user-issues) channel._
