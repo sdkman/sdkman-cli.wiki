@@ -1,6 +1,6 @@
 ### SDKMAN always reports that the Internet is not available. Is the service down?
 
-Many such circumstances are caused when organisations and countries block access to the free internet. Our services are hosted on [Digital Ocean](https://digitalocean.com/) in the US, and may not be accessible in such restrictive environments. If you are experiencing such issues, we recommend that you use a VPN or proxy to bypass such restrictions.
+Many such circumstances are caused when organisations and countries block access to the free internet. Our services are hosted on [Digital Ocean](https://digitalocean.com/) in the US and may not be accessible in such restrictive environments. If you have such issues, we recommend using a VPN or proxy to bypass these restrictions.
 
 ### I'm not seeing version XXX of my favourite SDK on SDKMAN. What can I do?
 
