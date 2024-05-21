@@ -42,7 +42,9 @@ This would then be zipped up and presented as `kotlin-1.8.0.zip`
 
 Most SDKs are packaged as _Universal_ binaries. An example of this is the Kotlin distribution above. It contains executables for all platforms and will not contain native binaries compiled for specific architects. The executables are usually Bash or Windows batch scripts that invoke some Java process. In this case, a single binary will be published to SDKMAN for a particular candidate version.
 
-With the growing popularity of GraalVM, many vendors are choosing to package _Platform Specific_ binaries for all target architectures. This could include binaries for Linux intel/arm64, macOS intel/arm64 and Windows. These custom-compiled binaries usually perform far better and don't have the cold-start time that a normal Java process has. This is often preferred for CLI tools that are invoked many times and need to be fast responding. To this end, we allow Vendors to publish multi-platform binaries, one binary per target platform or architecture. In cases like this, the zip archive's name will also reflect its target architecture, for example, `java-17.0.15-linux-aarch64.tar.gz`. We support the following platform identifiers:
+With the growing popularity of GraalVM, many vendors are choosing to package _Platform Specific_ binaries for all target architectures. This could include binaries for Linux intel/arm64, macOS intel/arm64 and Windows. These custom-compiled binaries usually perform far better and don't have the cold-start time that a normal Java process has. This is often preferred for CLI tools that are invoked many times and need to be fast responding. To this end, we allow Vendors to publish multi-platform binaries, one binary per target platform or architecture. In cases like this, the zip archive's name will also reflect its target architecture, for example, `java-17.0.15-linux-aarch64.tar.gz`.
+
+We support the following platform identifiers:
 
 | Identifier      | Platform architecture      |
 |-----------------|----------------------------|
@@ -54,3 +56,5 @@ With the growing popularity of GraalVM, many vendors are choosing to package _Pl
 | `WINDOWS_64`    | Windows 64bit              |
 | `MAC_OSX`       | macOS 64bit (Intel)        |
 | `MAC_ARM64`     | macOS ARM 64bit (M1)       |
+
+The `UNIVERSAL` versions are mutually exclusive from platform-specific versions. If you decide to publish your version for targeted platforms, you cannot publish a `UNIVERSAL` binary for that same version.
