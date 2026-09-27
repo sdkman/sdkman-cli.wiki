@@ -4,7 +4,7 @@ Many such circumstances are caused when organisations and countries block access
 
 ### I'm not seeing version XXX of my favourite SDK on SDKMAN. What can I do?
 
-Adding a new Version to an existing Candidate on SDKMAN is as simple as raising a pull request on our [Database Migrations project](https://github.com/sdkman/sdkman-db-migrations). When the PR has been reviewed, approved and merged it will be run against our database making it available for all our users.
+For most SDKs, the vendor publishes new versions directly through our API, so missing versions are usually a matter of the vendor not having pushed the release yet. Java distributions are sourced automatically from the [Foojay DISCO API](https://api.foojay.io). If a version is missing and you think it should be there, drop into the **#vendors** channel on [Discord](https://discord.gg/sdkman) or email [info@sdkman.io](mailto:info@sdkman.io) and we'll help. See the [vendor documentation](https://github.com/sdkman/sdkman-state/wiki/Vendor-Onboarding) for how publishing works.
 
 ### IntelliJ IDEA is not loading Java JDK when using SDKMAN on ArchLinux. What can I do?
 
@@ -19,4 +19,4 @@ The `java_home` tool is a system-level tool provided by OSX. On the other hand, 
 The progress bar is part of `curl`, which we use for our scripts. To prevent the progress bar from being displayed, you can add a `.curlrc` file to the user home directory (`~/.curlrc`) and fill it with the following content: `--no-progress-bar`.
 If this is not enough for you, you can also silence curl with the content `-s` in the same file.
 
-_If your questions haven't been answered, please feel free to join the SDKMAN [Slack](https://sdkman.slack.com) and get help in the [user-issues](https://sdkman.slack.com/app_redirect?channel=user-issues) channel._
+_If your questions haven't been answered, please feel free to join the SDKMAN [Discord](https://discord.gg/sdkman) and get help there._
