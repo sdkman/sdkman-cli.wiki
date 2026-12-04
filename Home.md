@@ -4,7 +4,7 @@ This wiki covers topics for users, vendors, and contributors who want to go deep
 
 ## Contents
 
-- **[FAQ](FAQ)** — Common questions and known gotchas (offline mode, ArchLinux conflicts, macOS `java_home`, CI pipelines)
+- **[FAQ](FAQ)** — Common questions and known gotchas (offline mode, SDKs missing in IntelliJ and other desktop apps, ArchLinux conflicts, macOS `java_home`, CI pipelines)
 
 ## For vendors
 
