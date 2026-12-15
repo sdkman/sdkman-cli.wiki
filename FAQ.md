@@ -4,7 +4,7 @@ Many such circumstances are caused when organisations and countries block access
 
 ### I'm not seeing version XXX of my favourite SDK on SDKMAN. What can I do?
 
-For most SDKs, the vendor publishes new versions directly through our API, so missing versions are usually a matter of the vendor not having pushed the release yet. Java distributions are sourced automatically from the [Foojay DISCO API](https://api.foojay.io). If a version is missing and you think it should be there, drop into the **#vendors** channel on [Discord](https://discord.gg/sdkman) or email [info@sdkman.io](mailto:info@sdkman.io) and we'll help. See the [vendor documentation](https://github.com/sdkman/sdkman-state/wiki/Vendor-Onboarding) for how publishing works.
+For most SDKs, the vendor publishes new versions directly through our API, so missing versions are usually a matter of the vendor not having pushed the release yet. Java distributions are sourced automatically from the [Foojay DISCO API](https://api.foojay.io). If a version is missing and you think it should be there, drop into the **#vendors** channel on [Discord](https://discord.gg/y9mVJYVyu4) or email [info@sdkman.io](mailto:info@sdkman.io) and we'll help. See the [vendor documentation](https://github.com/sdkman/sdkman-state/wiki/Vendor-Onboarding) for how publishing works.
 
 ### Java (and other SDKs) work in my terminal but not in IntelliJ or other desktop apps. Why?
 
@@ -34,4 +34,4 @@ The `java_home` tool is a system-level tool provided by OSX. On the other hand, 
 The progress bar is part of `curl`, which we use for our scripts. To prevent the progress bar from being displayed, you can add a `.curlrc` file to the user home directory (`~/.curlrc`) and fill it with the following content: `--no-progress-bar`.
 If this is not enough for you, you can also silence curl with the content `-s` in the same file.
 
-_If your questions haven't been answered, please feel free to join the SDKMAN [Discord](https://discord.gg/sdkman) and get help there._
+_If your questions haven't been answered, please feel free to join the SDKMAN [Discord](https://discord.gg/y9mVJYVyu4) and get help there._

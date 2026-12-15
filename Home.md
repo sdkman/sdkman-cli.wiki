@@ -15,6 +15,6 @@ Vendor documentation has moved to the **[SDKMAN! State wiki](https://github.com/
 
 ## Getting help
 
-- 💬 **Discord** — [Join the community](https://discord.gg/sdkman) for support, vendor questions, and general chat
+- 💬 **Discord** — [Join the community](https://discord.gg/y9mVJYVyu4) for support, vendor questions, and general chat
 - 🐛 **Issues** — [sdkman-cli](https://github.com/sdkman/sdkman-cli/issues) for CLI bugs and feature requests
-- 📦 **Missing a version?** — see the [vendor documentation](https://github.com/sdkman/sdkman-state/wiki/Vendor-Onboarding) or ask in [#vendors](https://discord.gg/sdkman) on Discord
+- 📦 **Missing a version?** — see the [vendor documentation](https://github.com/sdkman/sdkman-state/wiki/Vendor-Onboarding) or ask in [#vendors](https://discord.gg/y9mVJYVyu4) on Discord
